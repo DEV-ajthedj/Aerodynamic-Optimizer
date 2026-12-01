@@ -8,8 +8,8 @@ The following tree shows folders and files that are tracked by git as well as it
 
 ```text
 git     ROOT/
-I       ├── .git/                           <═══ internal git folder
-I       ├── .venv/                          <═══ python virtual environment
+I       ├── .git/                       <═══ internal git folder
+I       ├── .venv/                      <═══ python virtual environment
 I       ├── dataset/
 I       │   ├── cfd
 I       │   │   └── F_D_WM_WW_1/
@@ -17,14 +17,14 @@ I       │   │       ├── F_D_WM_WW_0001.vtk
 I       │   │       ├── ...
 I       │   │       └── F_D_WM_WW_0504.vtk
 I       │   └── meshes
-I       │       ├── E_S_WW_WM/              <═╗
-I       │       ├── E_S_WWC_WM/             <═╣
-I       │       ├── F_D_WM_WW/              <═╣
-I       │       ├── F_S_WWC_WM/             <═╬═ each folder has corresponding STL meshes inside
-I       │       ├── F_S_WWS_WM/             <═╣
-I       │       ├── N_S_WW_WM/              <═╣
-I       │       ├── N_S_WWC_WM/             <═╣
-I       │       └── N_S_WWS_WM/             <═╝
+I       │       ├── E_S_WW_WM/          <═╗
+I       │       ├── E_S_WWC_WM/         <═╣
+I       │       ├── F_D_WM_WW/          <═╣
+I       │       ├── F_S_WWC_WM/         <═╬═ each folder has corresponding STL meshes inside
+I       │       ├── F_S_WWS_WM/         <═╣
+I       │       ├── N_S_WW_WM/          <═╣
+I       │       ├── N_S_WWC_WM/         <═╣
+I       │       └── N_S_WWS_WM/         <═╝
 t       ├── models/
 t       │   ├── dl/
 t       │   └── rl/
