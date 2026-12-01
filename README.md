@@ -25,12 +25,12 @@ git     ROOT/
 -       │       ├── N_S_WW_WM/      <═╣
 -       │       ├── N_S_WWC_WM/     <═╣
 -       │       └── N_S_WWS_WM/     <═╝
-+       ├── models/
-+       │   ├── dl/
-+       │   └── rl/
+!       ├── models/
+!       │   ├── dl/
+!       │   └── rl/
 +       ├── .gitignore
 +       ├── README.md
 +       └── requirements.txt
 ```
 
-The git column specifies whether or not the file/folder is tracked or not, with `-` representing ignored and `+` representing tracked. Also, the ignored items are shown in red and the tracked items are shown in green. Some empty directories may not be present in the GitHub repository.
+The git column specifies whether or not the file/folder is tracked or not, with `-` representing ignored and `+` representing tracked. Also, the ignored items are shown in red and the tracked items are shown in green. Some empty directories may not be present in the GitHub repository. These empty directories are shown in orange and are represented with a `!`.
