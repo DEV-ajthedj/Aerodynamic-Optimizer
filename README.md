@@ -4,6 +4,9 @@ This repository hosts models that serve as a comparison of reinforcement and gen
 
 ## Directory Tree
 
+> [!WARNING]
+> This tree may not be updated as frequently as code is committed!!
+
 The following tree shows folders and files that are tracked by git as well as items that are ignored by the .gitignore file.
 
 ```diff
